@@ -35,25 +35,4 @@ It ensures secure voter registration, prevents duplicate voting, and provides el
 **Technologies:** C, File Handling, Structures  
 
 
-### 2. Banking Management System
-**Description:**  
-A basic banking system that allows users to create accounts, deposit and withdraw money, and view account details.
-
-**Key Features:**
-- Account creation  
-- Deposit & withdrawal system  
-- Balance tracking  
-- File-based data storage  
-
-
----
-
-### 3. Student Management System
-**Description:**  
-A system to manage student records including registration, update, search, and display functionality.
-
-**Key Features:**
-- Student record management  
-- Search and update operations  
-- File handling  
 
